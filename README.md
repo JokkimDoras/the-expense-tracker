@@ -1,16 +1,9 @@
-# React + Vite
+Money Tracker is a lightweight financial tracking application built with React and designed to demonstrate how a frontend app can manage shared state and persistent data without a traditional backend. The app records income and expenses, organizes them into a clean table, and calculates totals and balance. The central idea of this project is combining React Context for global state management with JSON Server for permanent data storage.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+At the heart of the application is the TransactionContext, which holds the main list of all financial entries. Instead of lifting state up through multiple parent components or relying on props, Context allows the entire app to access and update the transaction list from anywhere. This creates a simple but effective global data layer where the list of transactions always stays synchronized across the form, summary, and details views.
 
-Currently, two official plugins are available:
+To store the data permanently, the project uses JSON Server, which acts as a basic local database. When the application loads, a useEffect hook retrieves the saved transactions from the JSON file and places them into Context, allowing the UI to display the same data even after a browser refresh. New items added through the form are written directly to the JSON file, and deleted items are removed permanently as well. This gives the project persistent behavior similar to a database, but without the complexity of building a full backend or defining API routes manually.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Every transaction contains values like type, amount, category, and date, along with an automatically assigned ID. The ID ensures stable rendering and allows the app to remove specific items accurately. The calculation of total income, total expenses, and the remaining balance happens directly from the Context state, making the UI always reflect the most recent stored data.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Overall, Money Tracker highlights how a React application can maintain global state, synchronize with a local data source, and update the UI instantly in response to user actions. By combining Context, controlled inputs, dynamic tables, and a simple persistent data file, the project demonstrates clean component interaction and reliable state flow without relying on a traditional backend system. It is a practical example of handling shared data, maintaining consistency across components, and offering a smooth user experience with minimal architecture.
