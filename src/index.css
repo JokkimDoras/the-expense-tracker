@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7;
+  font-family: sans-serif;
+}
+
+/* Main root container */
+.app-root {
+  width: 100%;
+}
+
+/* Navbar */
+.navbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Page and Transaction layout */
+.app-page-transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+}
+
+.app-page-transaction > div {
+  flex: 1;
+}
+
+/* Summary section */
+.summary-header {
+  display: flex;
+  gap: 20px;
+}
+
+.income, .expenses {
+  width: 180px;
+  padding: 15px;
+  border-radius: 10px;
+  color:black;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.income {
+  background-color: rgb(138, 250, 138);
+}
+.income:hover{
+  background-color: rgb(140, 220, 140);
+}
+
+.expenses {
+  background-color: rgb(251, 119, 119);
+}
+.expenses:hover{
+  background-color:  rgb(236, 98, 98);
+}
+
+.summary-header h5 {
+  margin: 0;
+  margin-bottom: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+input,select {
+  height: 30px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+select{
+  height: 45px;
+}
+
+input:focus {
+  border-color: #888;
+}
+
+.for-chart{
+  height: 250px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.transaction-table{
+  width: 100%;
+  border-collapse:collapse;
+  margin-top: 30px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.transaction-table th {
+  padding: 12px;
+  text-align: left;
+}
+
+.transaction-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+
+.add{
+  margin-top: 20px;
+  background-color: rgb(36, 64, 224);
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: bolder;
+  font-weight: bolder;
+}
+.add:hover{
+  background-color: rgb(33, 51, 214);
+}
+select {
+  border: 1px solid #ccc;
+  height: 35px;
+}
+
+select:focus {
+  outline: 2px solid rgb(82, 82, 255);
+}
+
+input:focus{
+  outline: 2px solid rgb(104, 104, 255);
+}
+
+.icons{
+  cursor: pointer;
+}
+.icons:hover{
+  background-color: rgb(255, 172, 172);
+  border-radius: 5px;
+}
+
+.theme{
+  cursor: pointer;
+  margin-right: 50px;
+}

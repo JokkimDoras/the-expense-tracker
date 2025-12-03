@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "ea0b",
+      "type": "Income",
+      "amount": 1197,
+      "category": "food",
+      "date": "2025-12-01"
+    },
+    {
+      "id": "1a72",
+      "type": "Expense",
+      "amount": 33,
+      "category": "tea and biscuit",
+      "date": "2025-12-01"
+    }
+  ]
+}
